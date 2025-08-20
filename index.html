@@ -1,24 +1,223 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión Intro</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyIIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión Intro Kínder 4</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: Los Súper Ayudantes y sus Herramientas Mágicas</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Identificar herramientas (tecnología) que usan diferentes profesionales.</li>
+<li>Relacionar una herramienta con su propósito de "ayudar".</li>
+<li>Crear una historia sobre cómo la tecnología facilita un trabajo.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Creación de un dibujo que identifique a un profesional, sus herramientas tecnológicas clave y una explicación oral de cómo dichas herramientas le ayudan en su labor comunitaria.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Papel y crayones.</li>
+<li>Tarjetas con dibujos de profesionales (doctora, bombero, constructor).</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse).</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: Bienvenida y Adivinanzas de Nuestros Héroes ⏰ 5 min</h2>
+<p>¡Prepárense para una aventura donde descubriremos a los increíbles héroes que cuidan nuestra comunidad y sus secretos!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: El Gran Saludo y la Diapositiva Mágica ⏰ 3 min</h3>
+<p>Recibe a los niños con entusiasmo. Inicia la clase con una calurosa bienvenida y presenta la primera adivinanza. (Proyectar Diapositiva 1).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Hola, hola, mis pequeños exploradores de la tecnología! ¡Qué emoción que ya estemos aquí listos para nuestra misión de hoy! ¡Vamos a empezar con un gran saludo de exploradores! ¡Manitas arriba, manitas abajo! ¡Eso es! Hoy vamos a descubrir a unos héroes muy especiales que cuidan nuestra comunidad, ¡y también sus herramientas secretas! ¿Están listos para un juego de adivinanzas? ¡Vamos a ver qué tan buenos detectives somos! (Proyectar Diapositiva 1: Imagen de un constructor). Escuchen con atención: "Uso un casco y construyo edificios. Siempre estoy muy ocupado y mi trabajo me da mucho orgullo. ¿Quién soy?" ¡Pista: es alguien que hace casas muy fuertes! ¿Quién será, quién será? ¡Exacto, el constructor! ¡Son unos genios!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Más Adivinanzas y Pistas Visuales ⏰ 2 min</h3>
+<p>Continúa con una o dos adivinanzas adicionales para calentar el cerebro y fomentar la participación. Puedes usar las que se mencionan en la secuencia o crear otras. (Proyectar Diapositiva 2).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Lo hicieron increíble! ¡Vamos con la siguiente! (Proyectar Diapositiva 2: Imagen de una doctora o bombero). "Uso una bata blanca y escucho tu corazón. Siempre te ayudo a sentirte mejor. ¿Quién soy?" ¡Sí, la doctora! ¡Muy bien! Y una más: "Apago fuegos grandes y rescato a las personas. Mi camión es rojo y hace mucho ruido. ¿Quién soy?" ¡El bombero! ¡Son unos verdaderos campeones de las adivinanzas! Hoy vamos a aprender mucho sobre cómo estos héroes nos ayudan y qué cosas especiales usan para hacerlo.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: Misterio Revelado: El Maletín Secreto de los Ayudantes ⏰ 10 min</h2>
+<p>Descubramos juntos los tesoros tecnológicos que nuestros héroes comunitarios usan para hacer su magia.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: El Maletín del Bombero y la Diapositiva Sorpresa ⏰ 5 min</h3>
+<p>Elige la tarjeta de un bombero. Presenta al personaje y comienza a preguntar a los niños qué herramientas creen que usa. Introduce el concepto de "tecnología" como cualquier herramienta que ayuda a hacer un trabajo. (Proyectar Diapositiva 3).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Wow, qué bien lo hicieron con las adivinanzas! Ahora, ¡prepárense para una misión súper secreta! Hoy abriremos los maletines secretos de los héroes de nuestra comunidad para descubrir sus herramientas. ¡Miren lo que tengo aquí! (Muestra la tarjeta del bombero). ¡Es nuestro amigo el bombero! (Proyectar Diapositiva 3: Imagen de un bombero con sus herramientas). ¿Qué creen que usa el bombero para ser un súper héroe que nos ayuda a todos? ¿Usa una manguera gigante? ¿Un camión que hace 'sirenaaa'? ¿Un radio para hablar con su equipo? ¡Todas esas cosas son su 'tecnología', sus herramientas mágicas que le ayudan a hacer su trabajo increíble! ¿Se imaginan al bombero sin su manguera? ¡Sería muy difícil, verdad! Su manguera es su 'tecnología' para apagar fuegos. ¡Es como su superpoder!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Explorando Otros Maletines: Doctor y Constructor ⏰ 5 min</h3>
+<p>Introduce otros profesionales como la doctora y el constructor, y discute las herramientas que usan. Refuerza la idea de que estas herramientas son su "tecnología" para ayudar. (Proyectar Diapositiva 4).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente! Ahora, veamos a la doctora. (Muestra la tarjeta de la doctora). (Proyectar Diapositiva 4: Imágenes de la doctora y el constructor con sus herramientas). ¿Qué herramientas usa la doctora para ayudarnos cuando estamos enfermos? ¡Un estetoscopio para escuchar el corazón, un termómetro para ver si tenemos fiebre! ¡Todas esas son sus 'tecnologías' para cuidarnos! ¿Y el constructor? ¿Qué usa para hacer edificios altos y fuertes? ¡Un martillo, una grúa, un taladro! ¡Todas estas herramientas, por muy grandes o pequeñas que sean, son su 'tecnología' porque le ayudan a hacer su trabajo más fácil y mejor! ¡Así como un robot que nos ayuda a limpiar, estas herramientas ayudan a nuestros héroes!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡Manos a la Obra! Creando Nuestro Maletín de Héroes ⏰ 20 min</h2>
+<p>Es hora de que cada uno de ustedes se convierta en un artista y diseñador de herramientas para su propio héroe comunitario.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Preparando Nuestro Cuartel General Creativo y el Menú de Héroes ⏰ 5 min</h3>
+<p>Reparte una tarjeta de profesional a cada niño (o deja que la elijan). Entrega papel y crayones. Asegura que todos tengan su material y entiendan la tarea. (Proyectar Diapositiva 5).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien, equipo! Ahora que ya sabemos que todos los héroes tienen herramientas especiales, ¡es su turno de crear! Cada uno de ustedes va a recibir una tarjeta con un súper ayudante. ¡Miren bien quién les tocó! (Proyectar Diapositiva 5: Ejemplos de profesionales y algunas de sus herramientas). ¡Ahora, les voy a dar un papel y crayones para que dibujen a su héroe y, lo más importante, todas esas herramientas mágicas o 'tecnología' que usa para ayudarnos! Pueden dibujar la manguera del bombero, el estetoscopio de la doctora, la grúa del constructor... ¡Piensen en todo lo que les ayuda a hacer su trabajo! ¡Manos a la obra, artistas! Si alguien necesita ayuda para elegir, ¡yo les ayudo!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Diseñando las Herramientas del Héroe: ¡A Pensar y Dibujar! ⏰ 15 min</h3>
+<p>Circula entre los niños, ofreciendo ayuda y haciendo preguntas abiertas para fomentar la creatividad y el pensamiento. Anima a los niños a ser detallados en sus dibujos y a pensar en el propósito de cada herramienta. (Proyectar Diapositiva 6).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Qué gran idea, [Nombre del niño]! ¡Me encanta cómo estás dibujando al doctor! ¿Y qué crees que usa para escuchar los corazones de los niños? ¡Exacto, un estetoscopio! ¡Dibújalo! ¿Para qué le sirve? ¡Para saber si el corazón está contento! (Proyectar Diapositiva 6: Imágenes inspiradoras de niños dibujando o ejemplos simples de tecnología). ¡Anímense a ser detallados en sus dibujos! ¡Mientras más herramientas dibujen, más completo estará el maletín de su héroe! ¿Y qué pasaría si este constructor no tuviera su grúa? ¿Creen que podría levantar esas cosas pesadas? ¡Sería muy difícil! La grúa es su 'tecnología' para levantar cosas pesadas. ¡Piénsenle, piénsenle cómo cada herramienta ayuda! ¡Están haciendo un trabajo increíble, futuros inventores!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: Misión Cumplida: Compartiendo Nuestros Maletines de Héroes ⏰ 5 min</h2>
+<p>Es momento de celebrar nuestros logros y compartir cómo nuestras herramientas mágicas hacen del mundo un lugar mejor.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Desfile de Héroes y sus Inventos: ¡A Compartir! ⏰ 3 min</h3>
+<p>Pide a algunos voluntarios que muestren su dibujo a todo el grupo. Anímalos a nombrar al profesional y describir una o dos de las herramientas que dibujaron, explicando cómo ayudan. (Proyectar Diapositiva 7).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, atención, equipo de súper diseñadores! ¡Es hora de la parte más emocionante! ¡Vamos a hacer un "Show and Tell" de nuestros maletines secretos! ¿Quién quiere ser el primero en mostrarnos su maletín de héroe? ¡Levanten la mano! ¡Vamos a ver esas obras de arte! (Proyectar Diapositiva 7: Un fondo divertido para "Show and Tell"). Cuéntanos, [Nombre del niño], ¿quién es tu héroe y qué herramienta mágica dibujaste para él? ¿Cómo le ayuda esa herramienta a hacer su trabajo? ¡Excelente explicación! ¡Un aplauso para [Nombre del niño]! ¡Es increíble cómo pensaste en la linterna del bombero para ver en la oscuridad! ¡Muy bien!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Celebración Final de los Futuros Héroes y Nuestro Legado Tecnológico ⏰ 2 min</h3>
+<p>Agradece a todos por su participación y creatividad. Reitera la importancia de las herramientas (tecnología) para ayudar a las personas y conecta con la idea de que ellos también pueden ser futuros ayudantes. (Proyectar Diapositiva 8).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡MISIÓN CUMPLIDA, SÚPER EQUIPO DE TECH4GOOD AI First! ¡Hoy descubrimos que las herramientas son como magia que ayuda a nuestros héroes de la comunidad a hacer cosas increíbles! ¡Desde un médico con su estetoscopio hasta un bombero con su manguera! ¡Cada herramienta, cada 'tecnología', les ayuda a hacer su trabajo y a cuidar de nosotros! (Proyectar Diapositiva 8: Un gráfico de "¡Misión Cumplida!" o un gran pulgar arriba). ¿Qué fue lo que más les gustó de esta aventura de hoy? ¡Sus dibujos están padrísimos y sus ideas son geniales! ¡Son unos verdaderos creadores y futuros ayudantes de nuestra comunidad! ¡Un aplauso enorme para todos ustedes! ¡Nos vemos en la próxima misión donde seguiremos explorando el mundo de la tecnología y cómo nos ayuda a todos!</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
